@@ -120,7 +120,7 @@ und meine Antwort lautete daher auch, wir würden Fräulein
 Stahling in Ixstädt sehr bald persönlich besuchen. Ich durfte
 ihr auf keinen Fall mitteilen, daß ›Karl Marx‹ und jener
 Einbruch uns bereits sehr viel Mühe bereitet hatten und
-daß auch sie selbst, daß millionenschwere Fräulein Stahling,
+daß auch sie selbst, das millionenschwere Fräulein Stahling,
 uns keine Fremde war.
 
 Sie verabschiedete sich sehr dankbar und sichtlich
@@ -146,7 +146,7 @@ Auf unser Läuten erschien niemand. Fred wurde ungeduldig.
 
 Ich warnte ihn. Er ließ sich nicht halten.
 
-»Ach was!« wies er meine Einwendungen zurück »Fremdenheim
+»Ach was!« wies er meine Einwendungen zurück. »Fremdenheim
 ›Glück auf!‹ klingt so vertrauenswürdig, daß …«
 
 … Er war schon in den Garten gesprungen und stelzte
@@ -166,7 +166,7 @@ sollte, und als Fred dann urplötzlich mit Riesensätzen aus
 der Haustür hervorschoß und sich mir eilends näherte, ahnte
 ich das Allerschlimmste …
 
-»Was es geschehen, Fred?!«
+»Was ist geschehen, Fred?!«
 
 »Nur schnell!« stieß er hervor. »Ich habe sie glücklich
 ins Bewußtsein zurückgerufen … Die Schufte hatten ihr den
@@ -192,11 +192,10 @@ Fred blieb in der Tür entgeistert stehen.
 
 »Sie ist weg!!« keuchte er verwirrt … »Dort lag sie …
 Auf dem Bett … Dort sehen Sie noch die Gardinenschnüre, mit
-denen sie gefesselt war und die sich zerschnitten habe.
+denen sie gefesselt war und die ich zerschnitten habe.
 Was soll das alles?! Hat sie mich etwa nur genarrt?! War
 sie gar nicht bewußtlos?! Die Schufte können sie doch nicht
 verschleppt haben?! Die Fenster sind geschlossen …
-
 Vorhin war das eine offen, und ich verriegelte es wieder.«
 
 Ich stand hinter Fred noch halb im Flur, und ich zuckte
@@ -262,7 +261,7 @@ worden, daß Nr. 13 es nur mit Hilfe tadelloser Werkzeuge
 ausgehöhlt haben konnte.
 
 Nr. 13 verbarg darin auch die ›Laterne‹, fügte die
-äußere Steinschickt wieder ein, stand nachdenklich im Dunkeln
+äußere Steinschicht wieder ein, stand nachdenklich im Dunkeln
 da, lachte ärgerlich auf, als habe er sich soeben selbst
 bei einem schweren Denkfehler ertappt und rückte schnell
 Tisch und Schemel wieder zurecht, um das Seil einzuziehen
@@ -272,7 +271,7 @@ Als er den Knoten lösen wollte, fühlte er, daß unten
 im Hof jemand an dem Seil ruckte, — ruckte, nicht etwa gleichmäßig
 zog.
 
-Diese Rücke überraschten ihn ein wenig, — er erwiderte
+Diese Rucke überraschten ihn ein wenig, — er erwiderte
 sie, holte dann das Seil vollends ein und schob die Mauersteine,
 die ein Ganzes bildeten, von neuem vor das Loch. Selbst
 im Dunkeln fand er sich in der engen Zelle so gut zurecht,
@@ -358,13 +357,13 @@ Von Fräulein Erna Stahling wurde keine Silbe erwähnt.
 So wurden wir denn die ersten Sommergäste im ›Glück
 auf!‹, bekamen zwei gemütliche Zimmer mit Verbindungstür,
 Frau Hörbig kochte uns Tee. Dann waren wir allein und verarbeiteten
-Haralds Niederschrift, die aus fünf einzelnen Blätter zweifelhafter
+Haralds Niederschrift, die aus fünf einzelnen Blättern zweifelhafter
 Sauberkeit und beschrieben mit Tintenstift bestand. —
 
 Einzelnes lasse ich weg. Das Übrige bringe ich wörtlich.
 Ich bitte meine lieben Leser und Freunde, die einzelnen
 Punkte nicht aus Sensationsgier zu überfliegen, sondern
-scharf aufzumerken und insbesondere nicht voreiligen Schlüsse
+scharf aufzumerken und insbesondere nicht voreilige Schlüsse
 zu ziehen.
 
 <p class="centered">Die einzelnen Entwicklungsstadien
@@ -397,12 +396,12 @@ eintritt und die Kolonne der vier entwischen kann, während
 von den beiden Zurückbleibenden (von der Kolonne der zwei)
 der eine der Polizei in die Hände fällt. Der andere entkommt.
 
-> 3.) Ich lerne den Oberaufseher Karl Münzer des
+> 3.) Ich lerne den Oberaufseher Karl Mänzer des
 Zuchthauses Eisenstädt kennen und treffe mit ihm gewisse
 Vereinbarungen. (2. Mai)
 
 > 4.) Ich bleibe, zumeist nachts, in Ixstädt und
-beobachtete die Villa Stahling in dem Vorort, wobei es mir
+beobachte die Villa Stahling in dem Vorort, wobei es mir
 darauf ankommt, das Ziel der nächtlichen Ausflüge Fräulein
 Erna Stahlings kennenzulernen. Einmal übernachtete sie,
 allein ihr Auto lenkend, in dem Pensionat ›Glück auf!‹,
@@ -420,7 +419,7 @@ hat. Frau Therese Hörbig ist ihre frühere Amme.
 halte ich es für richtig, Schraut und Steen nach dem ›Glück
 auf!‹ zu bestellen.
 
-> 7.) (Nachtrag) 10., 11.Mai. — Erna St. fährt abermals
+> 7.) (Nachtrag) 10., 11. Mai. — Erna St. fährt abermals
 nach dem Pensionat. Ich beobachte sie und das Ehepaar Hörbig
 in einem Parterrezimmer. Sie schickt die Hörbigs zu Bett
 und erwartet offenbar jemand, sie zerschneidet die Drähte
@@ -482,7 +481,7 @@ und von innen verriegelt, und erst nach längerem Suchen
 entdeckte ich, daß die Tür meines großen, altehrwürdigen
 Kleiderschrankes nur angelehnt war …
 
-Freds stand dabei und stieß einen leisen Pfiff aus.
+Fred stand dabei und stieß einen leisen Pfiff aus.
 
 »Feine Sache, Herr Schraut! Das kleine Geheimnis soll
 uns später noch nützlich werden …«
@@ -536,11 +535,10 @@ Bild. —
 Wir hielten vor dem Polizeipräsidium. Ein Beamter führte
 mich zu dem zuständigen Kommissar der Kriminalabteilung.
 Der Herr war überaus höflich. Ich erklärte lediglich, Harst
-interessiere sich für den Fall ›Starling-Marx‹ — ob dies
+interessiere sich für den Fall ›Stahling — Marx‹ — ob dies
 wohl Karl Marx sei. Der Kommissar trat mit dem Bild ans
 Fenster, bejahte, gab es mir zurück und wollte wissen, woher
 ich es hätte. —
-
 Ich war zur Diskretion verpflichtet und erwiderte daher,
 das Bild sei uns anonym mit einem Zeitungsausschnitt über
 den Fall ›Marx‹ zugeschickt worden. Kommissar Trauter lächelte
@@ -608,7 +606,7 @@ könnte. Dieses Loch hatte einen ganz unauffälligen Verschluß
 aus einer Schicht von Ziegelsteinen.
 
 Wir rauchten nicht einmal, wir wußten ja, daß die Hörbigs
-spionierten, und wir hatten miteinander vereinbar, Fred
+spionierten, und wir hatten miteinander vereinbart, Fred
 solle während meiner Abwesenheit im Garten Wache halten.
 Harsts Aufzeichnungen trug ich im linken Schuh zwischen
 Oberleder und Futter.
@@ -687,9 +685,9 @@ mit langen Blicken.
 Hörbig zitterte …
 
 Fred spielte mit seiner Pistole … Es war nur eine Scheintodwaffe,
-doch als solche durchaus nicht zu erkennen ….
+doch als solche durchaus nicht zu erkennen …
 
-»Bitte …« Und der verängstigter Hausherr schlug den
+»Bitte …« Und der verängstigte Hausherr schlug den
 Schlafrock auseinander.
 
 Er war im Nachthemd, trug Filzschuhe, und seine dünnen,
@@ -704,12 +702,12 @@ hob die Schwurhand. »Bei Gott, ich lag im Bett!«
 
 »Verrückte Geschichte …!« meinte Steen etwas besänftigt.
 
-Ich hatte mich gesetzt und zog meine Schuh wieder an,
+Ich hatte mich gesetzt und zog meine Schuhe wieder an,
 — — stoppte plötzlich, faßte in den linken hinein und zog
 ein Papier hervor, auf das kaum leserlich gekritzelt war
 — Harsts Schrift:
 
-> > Das ganze war Bluff. Aber Erna Stahling ist mißtrauisch
+> Das ganze war Bluff. Aber Erna Stahling ist mißtrauisch
 geworden. Kein Wort zu den Hörbigs. Verbrennen.
 
 Ich hätte mir am liebsten die Stirn massiert. Allmählich
@@ -742,7 +740,7 @@ Sie hatte Sie beide belauscht, und … und …«
 übertönen, als sie die Mauertür benutzte … — Herr Schraut,
 ich schwöre Ihnen, ich habe nicht die geringste Ahnung,
 was das alles bedeuten soll. Meine Frau und ich sind schlichte
-ehrliche Leute, und …« — er begann faßt zu weinen, er konnte
+ehrliche Leute, und …« — er begann fast zu weinen, er konnte
 nicht weitersprechen, und Fred klopfte ihm begütigend auf
 die Schulter.
 
@@ -801,7 +799,7 @@ Klappt die Sache, so wird …«
 »… Sie wird nicht klappen! Sie haben mich zu Dingen
 verleitet, Marx, die recht wenig …«
 
-»… denn landläufigen Moralbegriffen entsprechen,« ergänzte
+»… den landläufigen Moralbegriffen entsprechen,« ergänzte
 der andere leichthin. »Mag sein … Aber wir wissen, um was
 es geht.«
 
@@ -810,7 +808,7 @@ Der Oberaufseher mit den scharfen Zügen blieb stehen.
 »Still! Drüben am Waldrand schlenderte der Förster
 entlang …! Hinlegen! Das fehlte noch, daß der uns anhält …!«
 
-Der Forstbeamter bog jetzt jedoch in die Felder ein
+Der Forstbeamte bog jetzt jedoch in die Felder ein
 und kam bald außer Sicht. Die seltsame Kolonne setzte ihren
 Marsch noch vorsichtiger fort.
 
@@ -863,7 +861,7 @@ im schnellsten Tempo davon. Der Inhaber des Autoverleihs
 saß selbst am Steuer, der Herr war zuverlässig und verschwiegen,
 er wußte ja, mit wem er es zu tun hatte. — —
 
-Der schnittigen Wagen hielt an einer dunklen Ecke der
+Der schnittige Wagen hielt an einer dunklen Ecke der
 Vorstadt, und ich setzte meinen Weg wie schon heute Mittag
 zu Fuß fort, fand mich leicht zurecht und kletterte frech
 über das geschlossene Tor der Stahling-Werke.
@@ -933,10 +931,10 @@ Beweis … — Vor dieser Konkurrenz warne ich Fred und dich.«
 Er streifte seinen linken Ärmel empor, und ich sah,
 daß er um den Unterarm ein Taschentuch gebunden hatte …
 
-»Streifschuß… <em>Ein</em> Treffer von vier Schüssen
+»Streifschuß … <em>Ein</em> Treffer von vier Schüssen
 mit Schalldämpfer, als ich mit dem Motorrad unterwegs war.
 Nehmt euch also in acht, die Burschen sind grobes Kaliber,
-und sie stellen den Schönheitsfehler in diesen so pikanten
+und sie stellen den Schönheitsfehler in diesem so pikanten
 Fall dar. Pikant, weil ja auch Erna Stahling äußerst pikant
 wirkt. Sie ist zwar keine landläufige Schönheit, und geistig
 steht sie hoch über dem Durchschnitt. — Das also ist nun
@@ -953,7 +951,7 @@ Er war mit ein paar Sätzen an der schweren Eisentür
 des Gewölbes und horchte.
 
 Dann winkte er mir. Wir liefen ins Freie, und als wir
-auf das Torwärterhäuschen zustürzen, vernahmen wir draußen
+auf das Torwärterhäuschen zustürzten, vernahmen wir draußen
 auf der Straße noch einen erstickten Schrei und dann das
 Schnurren eines Automotors.
 
@@ -979,9 +977,8 @@ und eine auf den Dielen liegende, zertretene Zigarre.
 »Hier stimmt natürlich irgend etwas nicht … Weshalb
 sonst die Hilferufe, die wir hörten?! Ob es des Barons Stimme
 war, weiß ich nicht. Aber etwas anderes weiß ich bestimmt:
-Erna Stahling erwartete vergangenen Nacht jemanden draußen
+Erna Stahling erwartete vergangene Nacht jemanden draußen
 bei den Hörbigs, jemand hatte sie dorthin bestellt, — wer?!
-
 Der Überfall auf die junge Dame hatte damit gar nichts
 zu schaffen, der Erwartete mag durch euch verscheucht worden
 sein …«
@@ -1010,7 +1007,7 @@ Ich ließ das Auto wieder an der Straßenecke vor der
 Villa halten, damit der Fahrer mir nicht allzu tief in die
 Karten schauen konnte. Der ganze Fall ›Zelle 13‹ war freilich
 so undurchsichtig, daß ein Uneingeweihter aus Einzelbeobachtungen
-gar nicht entnehmen konnte. Dennoch hielt ich es für angebracht,
+gar nichts entnehmen konnte. Dennoch hielt ich es für angebracht,
 den Autoverleihbesitzer nach Möglichkeit im unklaren über
 Ziele und Zwecke dieser etwas geheimnisvollen Ausflüge zu
 lassen. Aus demselben Grund begab ich mich auch nicht direkt
@@ -1229,7 +1226,7 @@ Ich hatte die Baracke und die Schaufenster nun gerade vor
 mir. Das alte Haus besaß zwei Stockwerke und ein Giebelfenster.
 Über dem Schaufenster hing ein großes Holzschild
 
-<p class="centered"><em>Puppenklinik</em></p>
+<p class="centered em">Puppenklinik</p>
 <p class="centered">Inhaberin Emilie Schramm</p>
 
 Eine Puppenklinik in der Wibbergasse?! — Ich konnte
@@ -1269,7 +1266,6 @@ Hände halb erhoben hatte und die Schellen, die er hielt,
 zusammenschlug …: Ein bescheidenes mechanisches Spielzeug.
 
 So schien es. —
-
 Aber die Bewegungen der Arme des Harlekins waren nicht
 gleichmäßig, es traten Pausen ein …
 
@@ -1279,8 +1275,8 @@ Zeichen benutzt. In dieser Hinsicht war er unglaublich erfinderisch.
 
 Leider hatte ich soeben nur die letzten Buchstaben
 des Schlußwortes einer Nachricht auffangen können. Ich wartete …
-Hoffentlich würden die Worte wiederholt, denn ihr Schluß
-besagten gar nichts. Sie hatten gelautet: ›… Muß um jeden
+Hoffentlich würden die Worte wiederholt, denn die Schlußworte
+besagten gar nichts. Sie hatten gelautet: ›… muß um jeden
 Preis verhindert werden.‹
 
 Ich hatte nicht umsonst mit einer Wiederholung des
@@ -1291,7 +1287,7 @@ Es begann wieder …
 Ich gab noch schärfer acht.
 
 > Schraut, kümmert euch fürs erste nicht um mich.
-Ich schwebe nicht gerade in momentaner Lebensgefahr. — E.St.
+Ich schwebe nicht gerade in momentaner Lebensgefahr. — E. St.
 (also Erna Stahling) wird wieder Teile des Familienschmuckes
 veräußern wollen, das muß um jeden Preis verhindert werden.
 
@@ -1330,7 +1326,7 @@ Ich griff in die Tasche …
 ebenso leise. »Ich bin Kriminalkommissar Trauter, und ich
 hoffe nun endlich, etwas mehr über diese mysteriöse Geschichte
 zu erfahren als bisher. Es muß um große Dinge gehen, — wenn
-das Ministerium sich einmischt, steht alle Mal Wichtiges
+das Ministerium sich einmischt, steht allemal Wichtiges
 auf den Spiel. Ich habe die Morsezeichen soeben mit entziffert,
 Herr Schraut. Deshalb vermutete ich Sie in der Nähe. Nun
 können wir gemeinsam vorgehen.«
@@ -1341,20 +1337,18 @@ inwieweit ich ihn einweihen durfte. Ich selbst wußte wenig,
 jedoch offenbar mehr als er.
 
 Trauter erriet wohl meine Gedanken.
-
 »Herr Schraut, ich will offen sein … Ich bin nicht zufällig
 hier. Vor vier Tagen wurden aus dem Zuchthaus Eisenstädt
 drei unserer übelsten Kunden entlassen, sie sollten sich
 bei der Polizei melden, aber sie unterließen es, und wir
 suchen sie nun.
-
 Uns ist seit längerem kein Geheimnis mehr, daß die
 Puppenklinik dort drüben — — das Haus gehört der dicken
 Mutter Schramm, die wie eine gottesfürchtige Korporalin
 der Heilsarmee ausschaut, womit ich nichts gegen die Heilsarmee
 sagen will — … also daß die Puppenklinik das schlimmste
 Hehler- und Ganovennest weit und breit sein muß. — Nur Beweise
-fehlen uns, das Weib ist zu schlau … —Also deshalb bin ich
+fehlen uns, das Weib ist zu schlau … — Also deshalb bin ich
 hier, und natürlich nicht allein … Ich habe für vier Uhr
 morgens eine Razzia angesetzt … — Ihres Freundes Harst Harlekin-Depesche
 bestärkt nur meine Absicht. Es muß hier endlich reiner Tisch
@@ -1373,9 +1367,9 @@ Soeben war ein besonders heller Blitz im Nordwesten
 über die schwarze Wolkenbank herniedergeglitten.
 
 Der Kommissar holte zu meinem Erstaunen unter seinem
-Mantel einen Telepfonhörer hervor …
+Mantel einen Telefonhörer hervor …
 
-»Die Leitungschnur habe ich hinter mir hergezogen,
+»Die Leitungsschnur habe ich hinter mir hergezogen,
 sie liegt auf der Straße,« bemerkte er kurz.
 
 Dann rief er in die Muschel:
@@ -1388,7 +1382,7 @@ Seiten wiederholt wurden.
 
 Fünf Dämchen mit Schirmen tauchten auf. Über das Tor
 der Einfahrt, in deren Winkel wir standen, schwangen sich
-nach fünf Gestal—ten, — drei Autotaxen näherten sich, hielten,
+noch fünf Gestalten, — drei Autotaxen näherten sich, hielten,
 und ihre Scheinwerfer zogen weiße Lichtbahnen durch die
 Wibbergasse.
 
@@ -1411,7 +1405,7 @@ Hinter mir ein halblauter Ruf …
 »Hier liegt ein Toter … Es ist der Kanal-Seppl — Kopfschuß,
 — — einer der drei unlängst Entlassenen …«
 
-Trauter zog mich von Fenster weg …
+Trauter zog mich vom Fenster weg …
 
 »Schnell, — zum Kanal hinab, — die Schufte verschleppen
 Ihren Freund!«
@@ -1432,7 +1426,7 @@ zum Kanalufer war nur angelehnt …
 
 Wir standen auf dem zementierten Treidelpfad, vor uns
 ankerte ein halbwracker großer Schleppkahn, hinter dem plötzlich
-ein gedecktes Motorboot hervorschoß…
+ein gedecktes Motorboot hervorschoß …
 
 Trauter fluchte …
 
@@ -1452,14 +1446,14 @@ gegen die Schutzplatte, aber das Boot glitt pfeilschnell
 davon, und als ein Polizeiboot ihm entgegenkam, verschwand
 es in einem engen Seitenkanal, wo ein Auto wartete. Der
 Wagen, von dem wir nur die Scheinwerfer deutlich erkannten,
-ruckte an, entschwand, und Trauter fluchte nach ärger …
+ruckte an, entschwand, und Trauter fluchte noch ärger …
 
 »Entwischt, Herr Schraut!«
 
 Es begann zu gießen. Das Polizeiboot schleppte das
 andere Boot heran.
 
-»Leer!« meldete der Beamte. »Aber vorn in der kleine
+»Leer!« meldete der Beamte. »Aber vorn in der kleinen
 Kajüte sind Blutspuren zu bemerken. Außerdem fand ich dies …«
 
 Er hielt seinem Vorgesetzten einen Uniformknopf mit
@@ -1491,7 +1485,7 @@ Straßenecke wie vorhin.«
 Ich wollte mir endlich Gewißheit verschaffen.
 
 Als ich mich dem Tor der Stahling-Werke näherte, schimmerte
-hinter dem Fenster des Wächterhäuschens Licht. An den Tisch
+hinter dem Fenster des Wächterhäuschens Licht. An dem Tisch
 saß ein graubärtiger Mann mit einer blauen Mütze auf dem
 Kopf.
 
@@ -1632,7 +1626,7 @@ Ich fuhr heim, ließ weit vor dem Gehöft halten und
 erklärte dem müden, verschlafenen Autoverleihbesitzer, ich
 würde anrufen, wenn ich den Wagen wieder brauchen sollte.
 
-Der unfreundlich, schwüle Maimorgen mit seinen Regenschleiern
+Der unfreundliche, schwüle Maimorgen mit seinen Regenschleiern
 hatte die Chaussee, die längst ausbesserungsbedürftig war,
 mit zahllosen schmutzigen Pfützen bedeckt, die Bäume am
 Wegrand tropften, und ›Glück auf!‹ erschien mir bei dieser
@@ -1679,13 +1673,13 @@ Der hatte sich immer noch nicht beruhigt.
 
 »Hinab in den Keller …! Schnell, Herr Schraut! Sicherlich
 ist die Erna Stahling auch dort!! Na, die kann sich gratulieren!!
-Mich so gemeint zu behandeln!«
+Mich so gemein zu behandeln!«
 
 Wir kannten die Keller … Die Haustür war offen. Als
 wir unten in dem Hauptgang, der sich bis zum Eiskeller hinzog,
 angelangt waren, sahen wir ganz hinten zwei Laternen und
 zwei Gestalten. Wir trabten weiter, — nun waren wir heran,
-einen der schweren Tür des kleinen Eiskellers lehnte Erna
+an der schweren Tür des kleinen Eiskellers lehnte Erna
 Stahling im Herrenmantel, Sporthosen und über Schnallgamaschen
 und tief ins Genick gezogener Mütze, in der einen Hand einen
 Bund Dietriche, in der anderen ein Päckchen.
@@ -1713,8 +1707,8 @@ wir nach oben, hier ist es wirklich zu kühl, und Ihr Versuch,
 die beiden dort im Eiskeller eingesperrten Personen zu befreien,
 wäre ohnedies gescheitert.«
 
-Zu meinem Erstaunen ließ sie sich ganz sorgsam nach
-oben führen, wenn Sie auch sehr unsicher die Kellertreppe
+Zu meinem Erstaunen ließ sie sich ganz folgsam nach
+oben führen, wenn sie auch sehr unsicher die Kellertreppe
 hinaufschritt und ihre Kräfte kaum mehr ausreichten, wenigstens
 nach außen hin etwas Haltung zu bewahren.
 
@@ -1722,19 +1716,19 @@ Fred und ich schlossen uns genauso zögernd an. Ich
 sah, daß Fred mehrmals die Eiskellertür musterte und wohl
 am liebsten dort eingedrungen wäre. Er konnte sich ja nicht
 im geringsten vorstellen, wer die beiden Gefangenen dort
-sein mochten, er wusste noch nicht von den Vorgängen in
-der Stadt, und auch für mich gab es hier so viel unklarer
+sein mochten, er wußte noch nichts von den Vorgängen in
+der Stadt, und auch für mich gab es hier so viel unklare
 Fragen, daß ich der weiteren Unterredung mit der jungen
 Millionärin sehr ungeduldig entgegensah.
 
 Sie saß nun in der Sofaecke, das Päckchen im Schoß,
 die Blicke stier auf den billigen Teppich gerichtet. Harst
-ließ er Zeit, sich zu erholen, reichte ihr sein Zigarettenetui
+ließ ihr Zeit, sich zu erholen, reichte ihr sein Zigarettenetui
 und ein Zündholz und sprach zunächst ganz harmlos über das
 unfreundliche Frühjahrswetter und über allerlei Nichtigkeiten.
 
 Erna Stahling mußte diese zarte Rücksichtnahme äußerst
-wohltuenden empfinden. Sie hob die schillernden Augen und
+wohltuend empfinden. Sie hob die schillernden Augen und
 betrachtete Harst wie ein ihr völlig fremdes oder neues
 Wesen. Ihre Züge entspannten sich, sie lehnte sich bequemer
 zurück und sagte dankbar: »Sie sind sehr gut zu mir, Herr
@@ -1795,7 +1789,7 @@ Fred und ich starrten den beiden ratlos nach.
 
 Etwa anderthalb Stunden später, genau acht Uhr morgens,
 stand Oberaufseher Mänzer vor dem Spiegel und rasierte sich.
-Es war eine beschwerliche Arbeit, den der linke Arm gehorchte
+Es war eine beschwerliche Arbeit, denn der linke Arm gehorchte
 nicht recht. Diese Halunken hatten ihm nachts eine Kugel
 durch das dicke Fleisch gejagt, und die Wunde schmerzte
 beträchtlich.
@@ -1839,7 +1833,7 @@ will nur lieber wieder gehen, sonst fällt es auf, daß ich
 hier so lange bei Ihnen bin … Wiedersehen …«
 
 Mänzer nickte kurz, und erst als er allein war, flog
-ein bedrohliches hartes Lächeln um seine energischten Mund.
+ein bedrohliches hartes Lächeln um seinen energischen Mund.
 
 Gleich darauf schnurrte das Telephon. »Mänzer, ich
 will Sie sofort sprechen,« meldete sich der Anstaltsdirektor.
@@ -1869,7 +1863,7 @@ mich wohl. Ihre Zeugnisse von früher sind nicht gerade erstklassig,
 und … — — Sie können gehen … Ich werde Bericht einreichen.
 Ihr verschlossenes Gesicht gefällt mir nicht. — Abtreten!«
 
-Münzer war heilfroh, vorläufig mit diesen halben Drohungen
+Mänzer war heilfroh, vorläufig mit diesen halben Drohungen
 davongekommen zu sein. Er schritt dem Büro der Anstaltsbibliothek
 zu, wo hinter einer Schranke seine drei Helfer bereits eifrig
 arbeiteten. Er setzte sich an seinen eigenen kleinen Tisch,
@@ -1899,7 +1893,7 @@ lernen.
 Dann räusperte sich der kleine Kalfaktor Biegel sehr
 vernehmlich, und Mänzer schaute sich um. Seine klaren ernsten
 Augen ruhten abwartend auf dem sehnigen Geldschrankknacker
-mit dem verkniffenem Gesicht, und Biegel krümmte sich vor
+mit dem verkniffenen Gesicht, und Biegel krümmte sich vor
 Verlegenheit noch mehr zusammen, gab sich dann aber doch
 einen innerlichen Ruck und begann halblaut sein ›Anliegen‹
 vorzutragen.
@@ -1995,7 +1989,7 @@ sondern es ist der Baron Ammersteg!!«
 Mänzer hatte sich sehr bequem auf die Schranke gelehnt
 und erwiderte zur Verblüffung der drei Geldschrankknacker:
 
-»Er stimmt, Kinder … Es ist nicht mehr Karl Marx … Karl
+»Es stimmt, Kinder … Es ist nicht mehr Karl Marx … Karl
 Marx war ja auch nur ein Name, der mit Wissen und Willen
 und mit eigener Zustimmung sich einsperren ließ. Ein Name,
 — Karl Marx! Wer dahinter steckt, werde ich euch nachher
@@ -2165,7 +2159,7 @@ Seine Frau trat mit Kanne und Sahnetopf ein.
 
 »… So, meine Herren, alles wieder in Ordnung!«
 
-»Ja, alles in Ordnung,« bestätigte Harald. »Wissen,
+»Ja, alles in Ordnung,« bestätigte Harald. »Wissen
 Sie, meine lieben Hörbigs, ich möchte sehr gern einmal mit
 Ihnen beiden den Fall ›Stahling‹ in aller Gemütlichkeit
 durchsprechen. Nehmen Sie also bitte Platz.«
@@ -2192,7 +2186,7 @@ Heimlichkeit tätigte er mit Verlusten Devisenkäufe … Er mag
 dabei drei Millionen verloren haben, jedenfalls müssen bei
 seinem Tod ungefähr neun Millionen in ausländischen Geldsorten
 — hohen Banknoten — noch vorhanden gewesen sein … Diese Devisengeschäfte
-war strafbar, und das wußte auch sein einziges Kind, das
+waren strafbar, und das wußte auch sein einziges Kind, das
 jedoch auf den Kranken keinerlei Einfluß mehr hatte. Nach
 seinem Tod wurde von dem riesigen Barvermögen nichts mehr
 gefunden. Fräulein Erna verheimlichte dies, vertraute sich
@@ -2201,8 +2195,7 @@ an, bat um Verschwiegenheit und benahm sich so eigentümlich,
 daß der Präsident Verdacht schöpfte. Von den Devisengeschäften
 hatte sie ihm nichts mitgeteilt, und deshalb mag ihr Benehmen,
 das wohl sehr zerfahren war, Argwohn erregt haben.
-
-Jedenfalls bat sie um Steuerstundung und vereiste nach
+Jedenfalls bat sie um Steuerstundung und verreiste nach
 Nizza, nachdem ihre Versuche, das Geld zu finden, fehlgeschlagen
 waren.«
 
@@ -2214,16 +2207,16 @@ bleibt: Das Geld ist verschwunden, und man nimmt an, der
 kranke Geheimrat könnte es an einem Platz verborgen haben,
 der ein zu gutes Versteck darstellt. Anfänglich freilich
 glaubte man weit Ärgeres von Fräulein Stahling, wie ich
-bereits andeutete. Diesem Verdacht habe ich zerstreuen können.
+bereits andeutete. Diesen Verdacht habe ich zerstreuen können.
 — Die junge Dame will ihren Vater nur in dem Punkt nicht
 bloßstellen, daß er die verbotenen Devisengeschäfte tätigte,
 — hieraus ergaben sich die vielen Irrungen und Wirrungen,
 hieraus ergab sich auch die Notwendigkeit, den großen Tresor
 gewaltsam zu öffnen, da ja die Schlüssel verdorben waren
 und da eine Durchleuchtung des Stahlschrankes von außen
-keine genügende Gewährt bot, daß er wirklich leer war.«
+keine genügende Gewähr bot, daß er wirklich leer war.«
 
-Noch immer rührten sich die Hörbigs nicht. Sie blicken
+Noch immer rührten sich die Hörbigs nicht. Sie blickten
 zu Boden und wollten wohl den Eindruck erwecken, daß sie
 von alledem die Quintessenz nicht recht verständen. Schließlich
 fand Frau Therese doch die notwendige Kraft, lediglich so
@@ -2274,7 +2267,7 @@ Ihren Trick … Und die drei Kriminalbeamten?«
 Ostpreußen, den man der verschwundenen Millionen wegen hierherbeordert
 hat und der mein Aufseher war … Allerdings begann unsere
 Bekanntschaft in etwas ungemütlicher Weise, denn als der
-Baron Ammersteg und ich auf Mänzer Einbrecherkolonne stießen,
+Baron Ammersteg und ich auf Mänzers Einbrecherkolonne stießen,
 wäre die Sache beinahe schief gegangen. Ich einigte mich
 jedoch rasch mit ihm und ließ mich verhaften. Kommissar
 Trauter wußte natürlich, wer Nr. 13 war.«
@@ -2305,9 +2298,9 @@ dem Zuchthaus telephonieren.
 In zehn Minuten hatte er dies erledigt, und er nahm
 wieder Platz.
 
-»Ihrer weichen Eier werden inzwischen kalt geworden
+»Ihre weichen Eier werden inzwischen hart geworden
 sein,« bemerkte Fred besorgt. »Soll ich sie in der Küche
-nach wärmen lassen? — Vielleicht erlausche auch ich etwas.«
+nachwärmen lassen? — Vielleicht erlausche auch ich etwas.«
 
 Harst winkte ab. »Unnötig. Das Geld ist im Haus. In
 einer halben Stunde werden die Gefangenen aus dem Eiskeller
@@ -2328,7 +2321,7 @@ ich gegen Hörbig einen ungewissen Verdacht, der sich freilich
 nur auf dessen Dienertätigkeit bei dem Geheimrat stützte …«
 
 Harsts eingehendere Ausführungen zu diesen Punkten
-kann ich hier übergehen. Nur eins sein noch angegeben: Über
+kann ich hier übergehen. Nur eins sei noch angegeben: Über
 den Baron vermied er nähere Erklärungen und betonte nur,
 daß Ammersteg zumeist verkleidet Fabrikwächter gespielt
 und nachts die leeren Fabrikräume durchsucht habe. »Sein
@@ -2368,7 +2361,7 @@ in den Eiskeller hinein.
 
 »Die beiden Gefangenen haben Knebel!« brüllte er.
 
-Im selben Augenblick schlug droben die schwerer Haupttür
+Im selben Augenblick schlug droben die schwere Haupttür
 des Kellers krachend zu.
 
 »Entflohen,« meinte Harst achselzuckend. »Arme Teufel,
@@ -2396,10 +2389,10 @@ enthält ein Gemenge, das jeden Motor in kurzem lahmlegt.
 — Seht ihr, — der Wagen läuft schon langsamer … Auf diese
 Weise kommen wir am sichersten zu dem Geld, ich mußte den
 Hörbigs eine Fluchtchance bieten, und sie sind auch prompt
-darauf hereinfallen … — Da — — der Wagen steht … Armen Narren!
+darauf hereingefallen … — Da — — der Wagen steht … Arme Narren!
 Und dort — — zwei Motorradler … Mänzer und Ammersteg sind
 pünktlich … — Hallo, der arme Kerl, der Hörbig, ist verrückt …
-Er schießt … Ich fürchte Therese wird Witwe werden.«
+Er schießt … Ich fürchte, Therese wird Witwe werden.«
 
 Der dünne Knall mehrerer Schüsse hallte herüber.
 
@@ -2423,7 +2416,7 @@ Mänzer begrüßte uns mit einem gemütlichen:
 »Alles im Lot, lieber Harst! Ihre Vorbereitungen waren
 ausgezeichnet …«
 
-Baron Ammersteg stand abseits und drehte und halb den
+Baron Ammersteg stand abseits und drehte uns halb den
 Rücken zu, die Hörbigs weinten kläglich. Dazu hatten sie
 auch allen Grund, denn sie trugen Stahlfesseln.
 
@@ -2453,7 +2446,7 @@ Langsam drehte der Baron sich um.
 vor mir selbst …« Seine Stimme schwankte vor Erregung. »Ich
 bin wohl Baron Detlev Ammersteg, nebenbei bin ich aber auch
 Beamter des Oberfinanzamtes, und zwar einer Abteilung, die
-ähnliche Aufgaben wie die Kriminalpolizei hat. —Meine Vorgesetzten
+ähnliche Aufgaben wie die Kriminalpolizei hat. — Meine Vorgesetzten
 schickten mich hinter Ihnen her nach Nizza, es ging ja um
 viele Millionen, und ich näherte mich Ihnen als Beamter
 in der Absicht, über den Verbleib des Geldes irgend etwas
