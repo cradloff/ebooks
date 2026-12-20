@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Eigenschaften für eBook</comment>
+<entry key="UUID">71d2ab46-192f-4b73-98c4-930fd2ae7088</entry>
+<entry key="title">Die Todestänzerin vom Gay Theater</entry>
+<entry key="collection">Harald Harst - aus meinem Leben</entry>
+<entry key="group-position">342</entry>
+<entry key="language">de</entry>
+<entry key="description">
+Die Todestänzerin vom Gay Theater
+
+Mr. Emanuel Bowen trocknete sich den Schweiß vom Gesicht und vom speckigen Genick, als der Expreß in den Kölner Hauptbahnhof einlief. Seit er Amsterdam verlassen und auf allerlei Umwegen über Belgien weitergereist war, hatte sich die Todesangst nur verringert, wenn er sich inmitten des lebhaften Betriebes eines Hotelspeisesaales oder im Zuge im Speisewagen befunden hatte. Seine Nerven waren vollständig erschöpft, sein Hirn übertrieben angefüllt mit unsinnigsten Vorstellungen drohender unmittelbarer Gefahr, und sein krankhaftes Mißtrauen hatte ihm sogar die Benutzung des Schlafwagens verboten, hatte in jedem harmlosen Reisenden einen Todfeind geargwöhnt.  Hier auf deutschem Boden fühlte er sich etwas sicherer, seit Tagen rauchte er wieder einmal mit Genuß eine seiner dicken Brasil, und als er sich nun zum Fenster seines Abteils erster Klasse halb hinauslehnte und auf dem Bahnsteig zumeist eilfertige, frohe Menschen in freundlicher Sommerkleidung erblickte, löste sich der bisherige Angstkrampf in seiner Seele und über das breite, fettige Gesicht flog ein dünnes Grinsen hin, während sich auch aus seinen hellen Fischaugen der gehetzte, scheue Ausdruck allmählich verlor.
+
+Trotzdem — vorsichtig mußte er sein, diesmal stand zuviel auf dem Spiel, und wenn er erst Berlin glücklich erreicht haben würde, durfte er sich auch wieder ein paar vergnügte Nächte machen, bevor das nächste, weit ungefährlichere Geschäft fällig war.
+</entry>
+<entry key="author">Walther Kabel</entry>
+<entry key="authorFileAs">Kabel, Walther</entry>
+<entry key="filename">Kabel, Walther - (342) Die Todestänzerin vom Gay Theater.epub</entry>
+<entry key="publisher">Verlag moderner Lektüre G. m. b. H. Berlin</entry>
+<entry key="subject">FICTION / Mystery &amp; Detective / Historical</entry>
+<entry key="rights">Public Domain</entry>
+<entry key="pubDate">1932</entry>
+<entry key="toc">true</entry>
+<entry key="toc-entries">h1, h3</entry>
+<entry key="freemarker">true</entry>
+</properties>
+
