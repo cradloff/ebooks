@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Eigenschaften für eBook</comment>
+<entry key="UUID">8956a985-6378-413e-b5d2-b636a0315f83</entry>
+<entry key="title">Allan Garps letzte Stunde</entry>
+<entry key="collection">Harald Harst - aus meinem Leben</entry>
+<entry key="group-position">343</entry>
+<entry key="language">de</entry>
+<entry key="description">
+Allan Garps letzte Stunde
+
+An einem regnerischen Aprilabend verließ ein großer schlanker Herr in dunkelgrauen Wettermantel und mit tief in die Augen gedrücktem Hut das am Berliner Zoologischen Garten gelegene Paradies-Hotel und schritt eilends in das unfreundliche Wetter hinaus. Der Portier warf ihm einen erstaunten Blick nach, murmelte etwas Unverständliches vor sich hin, und die Sache war hiermit vorläufig für ihn abgetan.
+
+Eine halbe Stunde später tauchte derselbe Herr in einer kleinen Kneipe im Berliner Norden auf, fragte den ob solch vornehmen Besuchs sehr überraschten biederen Wirt nach einem Mann namens Huber und wurde daraufhin in das sogenannte Vereinszimmer gewiesen, wo zur mäßigen Freude des Kneipenbesitzers seit einer Stunde drei Leute, die er am liebsten sofort wieder fortgeschickt hätte, denn der »Blaue Schwan« war ein durchaus einwandfreies und ehrbares Lokal, und der Wirt als alter Berliner hatte für eine gewisse Sorte Menschen einen untrüglichen Blick.
+
+Der hochgewachsene Fremde hatte bei seinem Eintritt in das Vereinszimmer sehr schnell und geschickt eine Halbmaske vor sein Gesicht geschoben und war nun vollkommen unkenntlich.
+
+Die gedämpfte Unterredung dauerte ungefähr eine halbe Stunde. Dann zahlte der Fremde, der seine Handschuhe nicht ablegte, jedem fünfhundert Mark, warf noch zwanzig Mark für die Zeche auf den Tisch und entfernte sich ohne besondere Eile. Der Wirt — genau wie der Portier — schickte ihm einen langen erstaunten Blick nach, und dieser Blick wurde noch mißtrauischer, als einer der drei hastig hinter dem Fremden das Lokal verließ. Aber »Zaunlatte« hätte sich diese Mühe sparen können. Der große Herr hatte ein Auto bereit und sauste davon, ohne daß Zaunlatte die Nummer lesen konnte.  —
+</entry>
+<entry key="author">Walther Kabel</entry>
+<entry key="authorFileAs">Kabel, Walther</entry>
+<entry key="filename">Kabel, Walther - (343) Allan Garps letzte Stunde.epub</entry>
+<entry key="publisher">Verlag moderner Lektüre G. m. b. H. Berlin</entry>
+<entry key="subject">FICTION / Mystery &amp; Detective / Historical</entry>
+<entry key="rights">Public Domain</entry>
+<entry key="pubDate">1932</entry>
+<entry key="toc">true</entry>
+<entry key="toc-entries">h1, h3</entry>
+<entry key="freemarker">true</entry>
+</properties>
+
